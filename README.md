@@ -6,7 +6,7 @@ An end-to-end ETL pipeline built with **Apache Spark (PySpark and Spark SQL)** o
 
 | | |
 | --- | --- |
-| Video demonstration (3 to 5 min) | [Watch the video](VIDEO_LINK_HERE) |
+| Video demonstration (3 to 5 min) | [Watch the video](https://youtu.be/il_0a6lhG2I) |
 
 ## What it answers
 
@@ -95,4 +95,4 @@ The data is **not included** in this repository. It is the [Yelp Open Dataset](h
 
 ## Author
 
-[Your name] · Student ID: [Student ID]
+[simra rizwan ] · Student ID: [GH1029993]
